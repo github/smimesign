@@ -8,7 +8,7 @@ import (
 	"github.com/github/smimesign/ietf-cms/protocol"
 )
 
-// Verify verifies the SingerInfos' signatures. Each signature's associated
+// Verify verifies the SignerInfos' signatures. Each signature's associated
 // certificate is verified using the provided roots. UnsafeNoVerify may be
 // specified to skip this verification. Nil may be provided to use system roots.
 // The full chains for the certificates whose keys made the signatures are
@@ -27,7 +27,7 @@ func (sd *SignedData) Verify(opts x509.VerifyOptions) ([][][]*x509.Certificate, 
 	return sd.verify(econtent, opts)
 }
 
-// VerifyDetached verifies the SingerInfos' detached signatures over the
+// VerifyDetached verifies the SignerInfos' detached signatures over the
 // provided data message. Each signature's associated certificate is verified
 // using the provided roots. UnsafeNoVerify may be specified to skip this
 // verification. Nil may be provided to use system roots. The full chains for

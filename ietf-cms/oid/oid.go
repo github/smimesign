@@ -124,7 +124,7 @@ var SignatureAlgorithmToX509SignatureAlgorithm = map[string]x509.SignatureAlgori
 }
 
 // X509PublicKeyAndDigestAlgorithmToSignatureAlgorithm maps X509 public key and
-// digest algorithms to to SignatureAlgorithm OIDs.
+// digest algorithms to SignatureAlgorithm OIDs.
 var X509PublicKeyAndDigestAlgorithmToSignatureAlgorithm = map[x509.PublicKeyAlgorithm]map[string]asn1.ObjectIdentifier{
 	x509.RSA: map[string]asn1.ObjectIdentifier{
 		DigestAlgorithmSHA1.String():   SignatureAlgorithmSHA1WithRSA,

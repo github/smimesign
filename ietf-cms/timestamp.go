@@ -12,7 +12,7 @@ import (
 
 // AddTimestamps adds a timestamp to the SignedData using the RFC3161
 // timestamping service at the given URL. This timestamp proves that the signed
-// message existed the time of generation, allowing verifiers to have more trust
+// message existed at the time of generation, allowing verifiers to have more trust
 // in old messages signed with revoked keys.
 func (sd *SignedData) AddTimestamps(url string) error {
 	var (
